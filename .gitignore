@@ -1,0 +1,82 @@
+# ===========================
+# 1. Python 核心忽略
+# ===========================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+develop-eggs/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# ===========================
+# 2. 虚拟环境 (Virtual Envs)
+# ===========================
+venv/
+.venv/
+env/
+.env/
+ENV/
+
+# ===========================
+# 3. IDE: PyCharm / JetBrains
+# ===========================
+# PyCharm 的项目配置文件夹
+.idea/
+# 某些项目结构下可能出现的 PyCharm 文件
+*.iml
+*.iws
+*.ipr
+# PyCharm 的输出目录 (较少见但安全起见)
+out/
+
+# ===========================
+# 4. IDE: VS Code
+# ===========================
+.vscode/
+*.code-workspace
+
+# ===========================
+# 5. 运行时产生的数据 (日志、报告、缓存)
+# ===========================
+# 我们的项目日志
+logs/
+*.log
+
+# 质检报告数据
+reports/
+*.csv
+*.xlsx
+*.xls
+
+# Streamlit 缓存 (如果以后用的话)
+.streamlit/
+
+# ===========================
+# 6. 敏感配置 (绝对禁止上传)
+# ===========================
+config.py
+
+# ===========================
+# 7. 系统文件 (Linux/Ubuntu)
+# ===========================
+# 临时文件 (vim, nano, gedit 等产生的备份)
+*~
+.*.swp
+.swp
+*.bak
+
+# 虽然你是 Ubuntu，但防止队友用 Mac 产生垃圾
+.DS_Store
